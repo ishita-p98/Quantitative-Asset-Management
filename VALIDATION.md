@@ -1,17 +1,19 @@
 # Validation and provenance
 
-The portfolio's original notebook, figures and result tables were drawn from the completed `Assignment1_8530414.zip` submission. The assignment's two supplied Python helper modules are third-party teaching materials and must retain attribution.
+The figures, result tables and notebook originate from the submitted `Assignment1_8530414.zip` archive. The supplied professor modules are included unchanged in `src/` and are not represented as personally authored implementations.
 
-## Checks against the saved submission
+## Source-level checks
 
-- The submission includes a 31-cell notebook, two professor-supplied Python modules, two required CSV files and 13 figures.
-- The saved performance table agrees with the values quoted in the README.
-- Equal-weight and inverse-volatility outputs match the assignment's reference values to the stated rounding.
-- The notebook retains its original submitted authorship and AI-assistance disclosure.
-- The prepared notebook setup was adapted to the repository's `data/` and `src/` directories without intentionally changing its numerical logic.
+- The submission includes a 31-cell notebook, two professor-supplied Python modules, two required CSV data files, and **13** PNG figures.
+- The saved performance table matches the figures quoted in the README.
+- The equal-weight and inverse-volatility check values agree with the assignment reference to the stated rounding.
+- The original notebook retains its submitted authorship and AI-assistance disclosure.
+- The notebook's setup cell has been adjusted to find `data/` and `src/` in the organized repository; the numerical logic has not been intentionally modified.
 
-## Remaining verification
+## Not yet independently certified
 
-A complete fresh execution of all notebook cells, including the 100-history Monte Carlo experiment, has **not yet been verified** after reorganizing the package. Results should be treated as saved submission outputs until a clean-checkout run succeeds.
+A clean environment run of all notebook cells, including the 100-history Monte Carlo study, has not yet been completed after reorganizing the files. A successful parse of notebook JSON or matching saved CSVs is not a substitute for an end-to-end rerun. Results remain the group's submitted output and should not be described as freshly recalculated.
 
-The source returns are in percentage points and must be converted to decimal form. The assignment's turnover uses post-return drifted weights and charges trading costs to the following month. Look-ahead experiments and hindsight-optimal weights are deliberately non-investable.
+## Data and economic limitations
+
+Monthly source returns are in percentage points and must be divided by 100. Trading turnover uses drifted holdings, and the next month bears the cost. The 1980–2026 sample is historical; hindsight-optimal weights and deliberately shifted estimation windows are not implementable. The professor-supplied optimizer and shrinkage estimators determine exact grading-compatible results.

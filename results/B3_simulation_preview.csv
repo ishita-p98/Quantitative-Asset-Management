@@ -1,0 +1,13 @@
+,History,Rule,Window,Sharpe
+0,1,1/N,120,0.4701
+1,1,Known optimal,120,0.8699
+2,1,Plug-in MV (60),60,0.2653
+3,1,Plug-in MV (120),120,0.2781
+4,1,Plug-in MV (240),240,0.3829
+5,1,Shrinkage MV (60),60,0.3665
+6,1,Shrinkage MV (120),120,0.4118
+7,1,Shrinkage MV (240),240,0.4004
+8,2,1/N,120,0.2999
+9,2,Known optimal,120,0.7348
+10,2,Plug-in MV (60),60,-0.2204
+11,2,Plug-in MV (120),120,-0.0558
