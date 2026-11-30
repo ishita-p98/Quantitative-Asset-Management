@@ -10,9 +10,13 @@ The figures, result tables and notebook originate from the submitted `Assignment
 - The original notebook retains its submitted authorship and AI-assistance disclosure.
 - The notebook's setup cell has been adjusted to find `data/` and `src/` in the organized repository; the numerical logic has not been intentionally modified.
 
-## Not yet independently certified
+## Clean-checkout execution — passed
 
-A clean environment run of all notebook cells, including the 100-history Monte Carlo study, has not yet been completed after reorganizing the files. A successful parse of notebook JSON or matching saved CSVs is not a substitute for an end-to-end rerun. Results remain the group's submitted output and should not be described as freshly recalculated.
+The complete notebook **executed successfully** in GitHub Actions from a fresh checkout with the published CSV inputs and supplied helper modules, including the 100-history Monte Carlo study. The workflow verified the key result tables and all 13 published figures. The executed notebook is retained as a workflow artifact.
+
+[Successful end-to-end validation run](https://github.com/ishita-p98/Quantitative-Asset-Management/actions/runs/46451602556).
+
+This confirms technical reproducibility, not independent economic validation of every modelling assumption or an external audit of the source data.
 
 ## Data and economic limitations
 
