@@ -1,0 +1,4 @@
+,Expected,Expected,Expected,Expected,Computed,Computed,Computed,Computed
+,Mean (%),Volatility (%),Sharpe,Turnover,Mean (%),Volatility (%),Sharpe,Turnover
+1/N,9.04,16.27,0.56,0.031,9.036,16.2713,0.5553,0.0308
+Inverse volatility,8.89,15.5,0.57,0.029,8.8859,15.4965,0.5734,0.0294

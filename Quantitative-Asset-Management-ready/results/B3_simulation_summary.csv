@@ -1,0 +1,9 @@
+Rule,Mean Sharpe,SD across histories
+1/N,0.4603,0.1553
+Known optimal,0.8851,0.1741
+Plug-in MV (60),0.1863,0.1614
+Plug-in MV (120),0.3171,0.1794
+Plug-in MV (240),0.472,0.1751
+Shrinkage MV (60),0.3151,0.1857
+Shrinkage MV (120),0.414,0.1795
+Shrinkage MV (240),0.5352,0.1637
