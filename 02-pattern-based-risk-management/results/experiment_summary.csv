@@ -1,0 +1,5 @@
+variant,reason,P4_sharpe,P3_sharpe,difference,status
+Locked primary,causal locked claims,0.8338886595,0.4998085102,0.3340801493,Primary result
+Retrospective recovery 100%,terminal accounting sensitivity,0.8401647294,0.5137125364,0.3264521929,Retrospective sensitivity
+Retrospective recovery 50%,terminal accounting sensitivity,0.7698620304,0.4365876390,0.3332743914,Retrospective sensitivity
+Retrospective recovery 0%,terminal accounting sensitivity,0.6887067842,0.3525857134,0.3361210708,Retrospective sensitivity
