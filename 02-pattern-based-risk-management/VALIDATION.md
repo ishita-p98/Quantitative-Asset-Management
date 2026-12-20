@@ -27,7 +27,8 @@ Primary P4–P3 paired block-bootstrap result: difference +0.3341; 95% interval 
 ## What was and was not validated for this publication
 
 - The final notebook JSON, saved outputs, source narratives, main result table, inference files and experiment logs were inspected.
-- The notebook's 17 embedded images and 3 separately saved output images were extracted; 17 relevant images are published in `figures/`.
+- The original 29-cell notebook is preserved as the primary research artefact in the prepared local publication package; the public GitHub page currently exposes the written methodology, result tables and chart summaries. The full executed notebook and its complete cell outputs have not yet been committed to the public branch.
+- Seventeen plots were extracted from the submitted notebook outputs. Eighteen repository-native SVG research charts were prepared from the saved quantitative results and linked inline in the project README; their values are labelled as submitted outputs, not fresh recalculations.
 - The saved performance and inference values quoted in the README were checked against the CSV outputs.
 - The notebook was **not rerun from a clean environment** as part of this publication. All code cells were executed in the submitted notebook, but this is not equivalent to a fresh independent rerun.
 - The course dataset is not included in this public repository. A fresh run requires access to the authorised Bloomberg-derived files.

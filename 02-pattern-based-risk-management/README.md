@@ -116,6 +116,48 @@ P7 does not outperform P5 in the submitted paired bootstrap (difference −0.033
 <figcaption>Exploratory 52-week-high ranking strategies. These were introduced after observing the main-period results and should not be read as independent confirmation.</figcaption>
 </figure>
 
+
+
+## Visual research record
+
+The charts below summarize the remaining reported evidence from the submitted notebook. Each is a chart of the saved submission outputs; it is not a fresh recalculation.
+
+### Return, drawdown and implementation
+
+![Compounded annual growth rate](figures/cagr.svg)
+
+![Maximum drawdown](figures/drawdown.svg)
+
+![Annualized turnover](figures/turnover.svg)
+
+![Risk-management exit counts](figures/exit_counts.svg)
+
+![Average locked-claim exposure](figures/locked_claims.svg)
+
+### Signal evidence and robustness
+
+![Descriptive forward returns](figures/forward_returns.svg)
+
+![Cost-sensitivity comparison](figures/cost_stress.svg)
+
+![Parameter and stress-test robustness](figures/stress_evidence.svg)
+
+![Frequency-matched stop comparison](figures/stop_comparison.svg)
+
+![Sensitivity to retrospective terminal recovery](figures/recovery_sensitivity.svg)
+
+### Historical stress periods
+
+![COVID selloff performance](figures/crisis_2020.svg)
+
+![2022 bear market performance](figures/crisis_2022.svg)
+
+### Supplementary factor and alternative-ranking evidence
+
+![Four-factor regression alpha estimates](figures/alpha_evidence.svg)
+
+![Conventional and 52-week-high momentum](figures/52week_comparison.svg)
+
 ## Data quality, accounting assumptions and limitations
 
 The final data audit records:

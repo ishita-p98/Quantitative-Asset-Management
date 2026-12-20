@@ -120,6 +120,17 @@ jupyter lab
 
 Open `notebooks/evaluation_engine.ipynb` and run all cells from the repository root or notebook folder. The original analysis uses only local files; no API key or internet connection is needed once dependencies are installed. **The reorganized notebook has not yet been rerun from top to bottom**, so the committed results remain those of the original submission.
 
+
+## Group Project — Pattern-Based Risk Management for Momentum Portfolios
+
+**Individual research, implementation and analysis by Ishita Pandey; historical data collection was collaborative.**
+
+Does a daily triple-top breakdown exit overlay improve a monthly 12–2 momentum portfolio? This project compares equal weight, unmodified momentum, momentum with a 5% trailing stop and momentum with a triple-top exits using historical S&P 100 constituents.
+
+The final point estimate is favourable against the stop-loss comparator, but the six-month paired block bootstrap does not reject equal Sharpe at 5% (P4−P3: +0.3341; p=0.0738). P4 is significantly below unmodified momentum (P4−P2: −0.0590; p=0.0036). The study therefore does not establish incremental value beyond both benchmarks.
+
+**[Explore the pattern-based risk-management project](02-pattern-based-risk-management/README.md)** · **[Validation and data limitations](02-pattern-based-risk-management/VALIDATION.md)**
+
 ## Important limitations
 
 - The 30 industries are historical value-weighted portfolios, not directly tradable assets with frictionless borrowing and shorting.
