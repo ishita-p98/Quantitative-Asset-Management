@@ -1,4 +1,4 @@
-name: Validate evaluation engine
+name: Validate Evaluation Engine notebook
 
 on:
   push:
@@ -13,6 +13,9 @@ jobs:
   notebook:
     runs-on: ubuntu-latest
     timeout-minutes: 90
+    defaults:
+      run:
+        working-directory: 01-evaluation-engine
     env:
       MPLBACKEND: Agg
       OPENBLAS_NUM_THREADS: "1"
@@ -41,7 +44,7 @@ jobs:
           PY
       - name: Execute full notebook without network access
         run: |
-          jupyter nbconvert --to notebook --execute notebooks/evaluation_engine.ipynb --output evaluation_engine_executed.ipynb --ExecutePreprocessor.timeout=3600 --ExecutePreprocessor.kernel_name=python3
+          jupyter nbconvert --to notebook --execute notebooks/evaluation_engine.ipynb --output evaluation_engine_executed.ipynb --output-dir /tmp --ExecutePreprocessor.timeout=3600 --ExecutePreprocessor.kernel_name=python3
       - name: Check output tables and figures
         run: |
           python - <<'PY'
@@ -60,6 +63,6 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: executed-evaluation-engine
-          path: notebooks/evaluation_engine_executed.ipynb
+          path: /tmp/evaluation_engine_executed.ipynb
           if-no-files-found: warn
           retention-days: 30

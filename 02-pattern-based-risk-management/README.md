@@ -136,8 +136,6 @@ The charts below summarize the remaining reported evidence from the submitted no
 
 ### Signal evidence and robustness
 
-![Descriptive forward returns](figures/forward_returns.svg)
-
 ![Cost-sensitivity comparison](figures/cost_stress.svg)
 
 ![Parameter and stress-test robustness](figures/stress_evidence.svg)
@@ -150,11 +148,15 @@ The charts below summarize the remaining reported evidence from the submitted no
 
 ![COVID selloff performance](figures/crisis_2020.svg)
 
+*P2, P3 and P4 only; short-window returns are descriptive.*
+
 ![2022 bear market performance](figures/crisis_2022.svg)
+
+*P2, P3 and P4 only; short-window returns are descriptive.*
 
 ### Supplementary factor and alternative-ranking evidence
 
-![Four-factor regression alpha estimates](figures/alpha_evidence.svg)
+**Four-factor regression context:** the submitted notebook reports annual alpha estimates and t-statistics of 0.25% (t = 0.3652) for P1, 0.69% (t = 0.5349) for P2, −2.20% (t = −1.0322) for P3 and −0.06% (t = −0.0476) for P4. These estimates are not statistically significant at conventional levels.
 
 ![Conventional and 52-week-high momentum](figures/52week_comparison.svg)
 
@@ -171,18 +173,17 @@ The primary accounting policy therefore freezes an unobservable position as a no
 
 Other limitations include approximate annual membership snapshots, possible stale unchanged vendor quotes, adjusted prices as proxies for chart resistance levels, a short ten-year final evaluation, a concentrated US large-cap universe, simplified market impact and taxes, and no verified terminal-event proceeds. The backtest is not a fully verified point-in-time corporate-action or execution record.
 
-## Reproducibility and files
+## Published materials and reproducibility
 
 | Path | Contents |
 |---|---|
-| `notebooks/Project_submission.ipynb` | Submitted research notebook, narrative and code cells |
-| `src/project_submission.py` | Code-cell export for easier source review |
-| `figures/` | 17 figures extracted from the notebook outputs and submitted output folder |
+| `README.md` | Research question, methodology, findings and charts |
+| `figures/` | Source-backed SVG charts prepared from the submitted output tables |
 | `results/` | Main performance, inference, stress, experiment and exposure tables |
 | `data/README.md` | Data dictionary, provenance and access conditions |
 | `VALIDATION.md` | Validation status and material caveats |
 
-**Data access:** Bloomberg-derived security-level files are not included in this public repository. Historical data collection was undertaken collaboratively, and the underlying data may be subject to platform redistribution restrictions. A local rerun requires authorised source files in `data/QAM_data_final/`. The submitted notebook is retained without its bulky stored cell outputs; the separately extracted figures and saved aggregate result tables preserve the submission's reported outputs. A clean rerun from an authorised local data copy has not been certified as part of this publication.
+**Data access:** Bloomberg-derived security-level files are not included in this public repository. Historical data collection was undertaken collaboratively, and the underlying data may be subject to platform redistribution restrictions. A local rerun requires authorised source files in `data/QAM_data_final/` and the original submitted notebook from the course archive. The public project release includes the research write-up, source-backed charts and selected aggregate result tables. The full submitted notebook and HTML export are retained in the course submission archive but are not currently published in this repository. A clean rerun from an authorised local data copy has not been certified as part of this publication.
 
 ## References
 

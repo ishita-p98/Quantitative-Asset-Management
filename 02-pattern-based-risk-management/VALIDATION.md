@@ -30,7 +30,7 @@ Primary P4–P3 paired block-bootstrap result: difference +0.3341; 95% interval 
 - The original 29-cell notebook is preserved as the primary research artefact in the prepared local publication package; the public GitHub page currently exposes the written methodology, result tables and chart summaries. The full executed notebook and its complete cell outputs have not yet been committed to the public branch.
 - Seventeen plots were extracted from the submitted notebook outputs. Eighteen repository-native SVG research charts were prepared from the saved quantitative results and linked inline in the project README; their values are labelled as submitted outputs, not fresh recalculations.
 - The saved performance and inference values quoted in the README were checked against the CSV outputs.
-- The notebook was **not rerun from a clean environment** as part of this publication. All code cells were executed in the submitted notebook, but this is not equivalent to a fresh independent rerun.
+- The notebook was **not rerun from a clean environment** as part of this publication. All code cells had execution counts and saved outputs in the submitted notebook, but this is not equivalent to a fresh independent rerun.
 - The course dataset is not included in this public repository. A fresh run requires access to the authorised Bloomberg-derived files.
 - Professor- or course-provided models are not claimed as original authorship; for this project, the portfolio simulation, detector, inference and experiment implementation are described as Ishita's work, while data collection is described as collaborative.
 
@@ -47,6 +47,6 @@ The data README explicitly states that a fully verified terminal-return backtest
 
 ## Scope of reproducibility
 
-The published notebook path resolver expects an authorised `QAM_data_final/` input folder under `data/` or alongside the notebook's project root. The public GitHub repository omits Bloomberg-derived security-level files. No API key or internet connection is used by the notebook once the authorised data files and Python dependencies are available.
+The original submitted notebook expects an authorised `QAM_data_final/` input folder relative to its working directory. The corresponding data folder is not redistributed here. The public GitHub repository omits Bloomberg-derived security-level files, the full notebook and the HTML export from the submission archive. No API key or internet connection is used by the notebook once the authorised data files and Python dependencies are available.
 
 A published result is not proof of data correctness, live tradability, complete corporate-action accounting, or statistical significance. The primary statistical test does not reject equal P4 and P3 Sharpe at 5%; P4 is significantly below P2 in the submitted test.
